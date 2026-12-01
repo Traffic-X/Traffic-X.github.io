@@ -216,10 +216,34 @@
       display: flex;
       flex-direction: column;
     }
+    .panel-card.panel-scroll {
+      height: 0;
+      min-height: 100%;
+      overflow: hidden;
+    }
+    .panel-card.panel-scroll .panel-list {
+      flex: 1 1 auto;
+      min-height: 0;
+      overflow-y: auto;
+      overscroll-behavior: contain;
+      padding-right: 8px;
+      scrollbar-gutter: stable;
+    }
+    .panel-card.panel-scroll .panel-list::-webkit-scrollbar {
+      width: 6px;
+    }
+    .panel-card.panel-scroll .panel-list::-webkit-scrollbar-thumb {
+      background: rgba(36, 74, 158, 0.28);
+      border-radius: 999px;
+    }
+    .panel-card.panel-scroll .panel-list::-webkit-scrollbar-track {
+      background: transparent;
+    }
     .panel-title {
       margin: 0 0 6px;
       font-size: 16px;
       color: #244a9e;
+      flex: 0 0 auto;
     }
     .panel-list {
       margin: 0;
@@ -461,6 +485,11 @@
       .hero { grid-template-columns: 1fr; }
       .avatar { max-width: 260px; }
       .exp-layout { grid-template-columns: 1fr; }
+      .panel-card.panel-scroll {
+        height: auto;
+        min-height: 0;
+        max-height: 280px;
+      }
       .pub-card { grid-template-columns: 1fr; }
       .activity-grid { grid-template-columns: 1fr; }
     }
@@ -529,11 +558,12 @@
             <li><strong>Baidu IDG (2017.03 - 2023.08)</strong>: V2X Autonomous Driving Perception Lead. Advanced the paradigm from single-agent perception to multi-agent cooperative intelligence and drove a unified vision foundation architecture for vehicle-road systems, validating foundation-model methodology in complex physical-world autonomy.</li>
           </ul>
         </aside>
-        <aside class="panel-card">
+        <aside class="panel-card panel-scroll">
           <h3 class="panel-title">Recent Academic Updates</h3>
           <ul class="panel-list">
-            <li class="update-news"><span class="update-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.8 13.8 8.2 18.2 10 13.8 11.8 12 16.2 10.2 11.8 5.8 10 10.2 8.2 12 3.8Z"/><path d="M18 15.5 18.8 17.2 20.5 18 18.8 18.8 18 20.5 17.2 18.8 15.5 18 17.2 17.2 18 15.5Z"/></svg></span><span class="update-prefix">[2026] Accepted:</span> <strong>PanoWorld</strong> (SIGGRAPH Asia), <strong>ArtifactWorld</strong> (ACMMM), <strong>Sat2RealCity</strong>, <strong>You Only Gaussian Once</strong> (PRCV).</li>
-            <li>[2026] World-R0 / STAR / Pano2World / AdaptSplat: unified world representation, topology-aware 3D understanding, and indoor spatial generation works released on arXiv.</li>
+            <li>[2026] <strong>World-R0</strong>: a unified causal representation for world modeling, supporting video, action, and 3D scene generation; released on arXiv.</li>
+            <li class="update-news"><span class="update-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.8 13.8 8.2 18.2 10 13.8 11.8 12 16.2 10.2 11.8 5.8 10 10.2 8.2 12 3.8Z"/><path d="M18 15.5 18.8 17.2 20.5 18 18.8 18.8 18 20.5 17.2 18.8 15.5 18 17.2 17.2 18 15.5Z"/></svg></span><span class="update-prefix">[2026] Accepted:</span> <strong>PanoWorld</strong> (SIGGRAPH Asia), <strong>ArtifactWorld</strong> (ACMMM), <strong>Sat2RealCity</strong>, <strong>You Only Gaussian Once</strong> (PRCV); <strong>STAR</strong> (WACV 2027).</li>
+            <li>[2026] Pano2World / AdaptSplat: indoor spatial world model and feed-forward 3DGS works released on arXiv.</li>
             <li>[2025] DoReMi / AttentionGS: papers on world models and 3D Gaussian Splatting released on arXiv.</li>
             <li>[2025] RT-DETRv3 accepted by WACV, delivering strong real-time end-to-end detection performance.</li>
             <li>[2024] ViT-CoMer accepted by CVPR, strengthening dense prediction backbone design.</li>

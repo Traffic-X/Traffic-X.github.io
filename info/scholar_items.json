@@ -1,5 +1,21 @@
 [
   {
+    "title": "World-R0: A Unified Representation for World Modeling",
+    "authors": "Yifeng Shi, Mingwei Xing, Xinliang Wang, Jinrang Jia, Zhenjia Li",
+    "venue": "arXiv preprint arXiv:2611.37003 , 2026",
+    "year": 2026,
+    "link": "https://arxiv.org/abs/2611.37003",
+    "type": "paper"
+  },
+  {
+    "title": "STAR: A Spatial-Topology Aware Routing Framework for Generalizable 3D Scene Understanding",
+    "authors": "Mingwei Xing, Xinliang Wang, Yifeng Shi",
+    "venue": "arXiv preprint arXiv:2608.11699 , 2026",
+    "year": 2026,
+    "link": "https://arxiv.org/abs/2608.11699",
+    "type": "paper"
+  },
+  {
     "title": "Pano2World: End-to-End 3D Generation via Unified Multi-View Sequences",
     "authors": "Zhenjia Li, Jinrang Jia, Yifeng Shi",
     "venue": "arXiv preprint arXiv:2607.00832 , 2026",
@@ -64,11 +80,11 @@
     "type": "paper"
   },
   {
-    "title": "DoReMi: A Domain-Representation Mixture Framework for Generalizable 3D Understanding",
-    "authors": "M Xing, X Wang, Y Shi",
+    "title": "DoReMi: Bridging 3D Domains via Topology-Aware Domain-Representation Mixture of Experts",
+    "authors": "Mingwei Xing, Xinliang Wang, Yifeng Shi",
     "venue": "arXiv preprint arXiv:2511.11232 , 2025",
     "year": 2025,
-    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=KlHuj2QAAAAJ&cstart=20&pagesize=80&citation_for_view=KlHuj2QAAAAJ:e5wmG9Sq2KIC",
+    "link": "https://arxiv.org/abs/2511.11232",
     "type": "paper"
   },
   {

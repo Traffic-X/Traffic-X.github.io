@@ -1,4 +1,6 @@
 {
+  "world-r0 a unified representation for world modeling": "info/paper_figs/auto/paper_2026_worldr0_teaser.png",
+  "star a spatial-topology aware routing framework for generalizable 3d scene understanding": "info/paper_figs/auto/paper_2026_star_fig1.png",
   "pano2world end-to-end 3d generation via unified multi-view sequences": "info/paper_figs/auto/paper_2026_pano2world_fig1.png",
   "panoworld a generative spatial world model for consistent whole-house panorama synthesis": "info/paper_figs/auto/paper_2026_panoworld_fig1.jpg",
   "adaptsplat adapting vision foundation models for feed-forward 3d gaussian splatting": "info/paper_figs/auto/paper_2026_adaptsplat_fig2.png",
@@ -7,6 +9,7 @@
   "sat2realcity geometry-aware and appearance-controllable 3d urban generation from satellite imagery": "info/paper_figs/auto/paper_real_01_161cc241.png",
   "rt-detrv3 real-time end-to-end object detection with hierarchical dense positive supervision": "info/paper_figs/auto/paper_real_02_15bb6764.png",
   "explore the lidar-camera dynamic adjustment fusion for 3d object detection": "info/paper_figs/auto/paper_real_03_2078d173.png",
+  "doremi bridging 3d domains via topology-aware domain-representation mixture of experts": "info/paper_figs/auto/paper_real_04_899e6d47.png",
   "doremi a domain-representation mixture framework for generalizable 3d understanding": "info/paper_figs/auto/paper_real_04_899e6d47.png",
   "cruise cooperative reconstruction and editing in v2x scenarios using gaussian splatting": "info/paper_figs/auto/paper_real_05_ad8e502b.png",
   "attentiongs towards initialization-free 3d gaussian splatting via structural attention": "info/paper_figs/auto/paper_real_06_d5ce8969.png",

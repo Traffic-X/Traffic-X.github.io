@@ -532,7 +532,7 @@
           <h3 class="panel-title">Recent Academic Updates</h3>
           <ul class="panel-list">
             <li class="update-news"><span class="update-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.8 13.8 8.2 18.2 10 13.8 11.8 12 16.2 10.2 11.8 5.8 10 10.2 8.2 12 3.8Z"/><path d="M18 15.5 18.8 17.2 20.5 18 18.8 18.8 18 20.5 17.2 18.8 15.5 18 17.2 17.2 18 15.5Z"/></svg></span><span class="update-prefix">[2026] Accepted:</span> <strong>PanoWorld</strong> (SIGGRAPH Asia), <strong>ArtifactWorld</strong> (ACMMM), <strong>Sat2RealCity</strong>, <strong>You Only Gaussian Once</strong> (PRCV).</li>
-            <li>[2026] Pano2World / AdaptSplat: latest indoor spatial world model and feed-forward 3DGS works released on arXiv.</li>
+            <li>[2026] World-R0 / STAR / Pano2World / AdaptSplat: unified world representation, topology-aware 3D understanding, and indoor spatial generation works released on arXiv.</li>
             <li>[2025] DoReMi / AttentionGS: papers on world models and 3D Gaussian Splatting released on arXiv.</li>
             <li>[2025] RT-DETRv3 accepted by WACV, delivering strong real-time end-to-end detection performance.</li>
             <li>[2024] ViT-CoMer accepted by CVPR, strengthening dense prediction backbone design.</li>
@@ -580,7 +580,7 @@
     </section>
 
     <footer>
-      Last updated: 2026-07-28 · Full list rendered from Scholar export
+      Last updated: 2026-12-01 · Full list rendered from Scholar export
     </footer>
   </div>
 
@@ -654,6 +654,16 @@
     }
 
     const curatedSummaries = {
+      "world-r0 a unified representation for world modeling": {
+        problem: "Video, action, and 3D scene generation often rely on separately adapted visual representations, which breaks a reusable world-modeling interface and can discard useful information.",
+        method: "Learns a causal world representation via asymmetric distillation from bidirectional video and image teachers, plus feature-energy-aware noise-schedule modulation for generation.",
+        impact: "Provides one causal representation that supports video, action, and 3DGS generation while retaining strong understanding performance."
+      },
+      "star a spatial-topology aware routing framework for generalizable 3d scene understanding": {
+        problem: "Cross-sensor topological discrepancies make unified 3D scene understanding hard; feature-only MoE routers underrepresent local sampling topology when semantics are consistent but geometry differs.",
+        method: "Combines multi-attribute self-supervised pre-training with Domain-Spatial-Guided Routing and Entropy-controlled Dynamic Allocation for topology-aware expert routing.",
+        impact: "Improves generalizable indoor/outdoor 3D understanding, reaching strong mIoU on ScanNet and S3DIS."
+      },
       "pano2world end-to-end 3d generation via unified multi-view sequences": {
         problem: "A single panorama only supports look-around viewing; converting it into a persistent, free-viewpoint 3D scene is hard because iterative completion accumulates error and video priors constrain multi-direction coverage.",
         method: "Builds a coarse 3DGS proxy for geometrically aligned guidance panoramas, jointly denoises multi-view targets with View-Aware Attention Routing, and uses a Latent Feature Adapter to distill multi-view latents into the final 3D Gaussian scene.",
